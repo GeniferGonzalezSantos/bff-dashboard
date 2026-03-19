@@ -1,4 +1,3 @@
-// server/controllers/dashboardController.ts
 import { dashboardService } from "@/services/dashboardService"
 
 type DashboardResponse = Awaited<ReturnType<typeof dashboardService>>
