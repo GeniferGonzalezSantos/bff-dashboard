@@ -20,17 +20,17 @@ export function DashboardView({ data }: DashboardViewProps) {
       <div className="mx-auto max-w-3xl">
         <header className="mb-8 px-6 py-7">
           <h1 className="mt-3 text-3xl font-semibold tracking-tight text-slate-950">
-            Visao geral da conta
+            Visão geral da conta
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
-            Acompanhe saldo, limite disponivel e transacoes recentes em uma interface simples e objetiva.
+            Acompanhe saldo, limite disponível e transações recentes em uma interface simples e objetiva.
           </p>
         </header>
 
         <section className="space-y-4">
           <Accordion
             title="Saldo"
-            subtitle="Valor disponivel para movimentacao imediata."
+            subtitle="Valor disponível para movimentação imediata."
             value={formatCurrency(data.balance)}
             defaultOpen
           >
@@ -44,11 +44,11 @@ export function DashboardView({ data }: DashboardViewProps) {
 
           <Accordion
             title="Limite"
-            subtitle="Credito adicional separado do saldo."
+            subtitle="Crédito adicional separado do saldo."
             value={formatCurrency(data.limit)}
           >
             <div className="rounded-2xl bg-amber-50 px-4 py-4">
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-amber-700">Limite disponivel</p>
+              <p className="text-xs font-medium uppercase tracking-[0.2em] text-amber-700">Limite disponível</p>
               <p className="mt-2 text-3xl font-semibold text-amber-900">
                 {formatCurrency(data.limit)}
               </p>
@@ -56,8 +56,8 @@ export function DashboardView({ data }: DashboardViewProps) {
           </Accordion>
 
           <Accordion
-            title="Transacoes"
-            subtitle="Historico recente da conta."
+            title="Transações"
+            subtitle="Histórico recente da conta."
             value={`${data.transactions.length} itens`}
           >
             <ul className="space-y-3">
