@@ -1,8 +1,9 @@
+import Home from "@/pages/index"
 
-export default function Home() {
+export default function App() {
   return (
     <div>
-     <h1> Hello World!!</h1>
+      <Home />
     </div>
-  );
+  )
 }
